@@ -31,4 +31,7 @@ Gerekenler: Node.js 18+ (Remotion için). Kurulumu ajan kendisi yapar.
 ## Özgünlük
 Tarzdan öğrenin, kopyalamayın. Başka kanalların karakter tasarımlarını, sahnelerini, logolarını ve filigranlarını kullanmayın. Fikir ve karakter sizin olsun.
 
+## Lisans
+MIT. Ücretsiz kullanabilir, değiştirebilir ve paylaşabilirsiniz; ayrıntı `LICENSE` dosyasında.
+
 Hazırlayan: Motha AI
